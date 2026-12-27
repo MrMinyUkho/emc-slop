@@ -15,6 +15,8 @@
 | Цвета | `Theme.cs`; стили элементов в `Styles.xaml` |
 | Диалог | `Prompt` в `Dialogs.cs` |
 | COM и Win32 | `Native.cs`; для колонок `PanelLayout.cs` |
+| Иконка | `assets/icon.ico`, собрана из `icon.png` в размерах 16–256 |
+| Версия | `src/Directory.Build.props` |
 | Параметр запуска | `Program.Option` в `Emc.Launcher` |
 
 Код и интерфейс на русском. Комментарии объясняют «почему», а не «что».
@@ -44,6 +46,12 @@ powershell -ExecutionPolicy Bypass -File build.ps1 -Out dist-test
 - `Start-Process -Wait` ждёт и дочерний резидент, то есть зависает. Используй `Process.Start(...).WaitForExit()`.
 - В PowerShell нет регистра у переменных: `$a` затирает `$A`.
 - Скрипты с кириллицей для Windows PowerShell 5.1 сохраняй в UTF-8 с BOM.
+
+## Релиз
+
+1. Подними версию в `src/Directory.Build.props`, собери и проверь.
+2. Новая библиотека: добавь текст её лицензии в `licenses`.
+3. Упакуй содержимое сборки в `emc-slop-<версия>-win-x64.zip` и выложи: `gh release create v<версия> <архив>`.
 
 ## Что проверить после правок
 

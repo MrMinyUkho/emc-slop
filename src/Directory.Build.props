@@ -1,0 +1,9 @@
+<Project>
+  <!-- Общее для обеих программ; версия релиза меняется здесь -->
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <Product>ExplorerMC</Product>
+    <Company>MrMinyUkho</Company>
+    <Copyright>© 2026 MrMinyUkho, MIT</Copyright>
+  </PropertyGroup>
+</Project>

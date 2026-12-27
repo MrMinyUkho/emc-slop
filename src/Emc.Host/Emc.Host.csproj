@@ -7,6 +7,7 @@
     <AssemblyName>emc-host</AssemblyName>
     <RootNamespace>Emc.Host</RootNamespace>
     <UseWPF>true</UseWPF>
+    <ApplicationIcon>..\..\assets\icon.ico</ApplicationIcon>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationManifest>app.manifest</ApplicationManifest>

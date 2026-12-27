@@ -9,3 +9,5 @@ foreach ($p in 'Emc.Host', 'Emc.Launcher') {
     dotnet publish "$PSScriptRoot\src\$p" -c Release -r win-x64 -o $dist -v q --nologo
     if ($LASTEXITCODE) { throw "Сборка $p не удалась" }
 }
+# Лицензии библиотек обязаны ехать вместе с готовой сборкой
+Copy-Item "$PSScriptRoot\LICENSE", "$PSScriptRoot\README.md", "$PSScriptRoot\licenses" $dist -Recurse -Force

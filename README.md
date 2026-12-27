@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="96" align="right" alt="">
+
 # ExplorerMC
 
 Файловый менеджер для Windows 11: две панели и клавиши Midnight Commander, а внутри панелей настоящий Проводник с его контекстным меню, перетаскиванием, значками и предпросмотром.
@@ -10,6 +12,10 @@
 ## Требования
 
 Windows 11 x64 и [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+
+## Установка
+
+Скачай архив со страницы [Releases](https://github.com/MrMinyUkho/emc-slop/releases/latest), распакуй в постоянное место и запусти `emc.exe`. Сборка не подписана, поэтому SmartScreen может предупредить при первом запуске.
 
 ## Сборка
 
@@ -63,4 +69,4 @@ F1 в программе показывает полный список. Осн�
 
 ## Лицензия
 
-[MIT](LICENSE). Используются [AvalonEdit](https://github.com/icsharpcode/AvalonEdit), [TextMateSharp](https://github.com/danipen/TextMateSharp) и GregsEx (MIT), [PDFium](https://pdfium.googlesource.com/pdfium/) в [сборке bblanchon](https://github.com/bblanchon/pdfium-binaries) (Apache-2.0). Их тексты лицензий нужно приложить, если распространяешь готовую сборку.
+[MIT](LICENSE). Используются [AvalonEdit](https://github.com/icsharpcode/AvalonEdit), [TextMateSharp](https://github.com/danipen/TextMateSharp) и GregsEx (MIT), [PDFium](https://pdfium.googlesource.com/pdfium/) в [сборке bblanchon](https://github.com/bblanchon/pdfium-binaries) (Apache-2.0). Грамматики и темы подсветки взяты из [VS Code](https://github.com/microsoft/vscode) (MIT). Тексты лицензий лежат в [licenses](licenses), `build.ps1` кладёт их рядом с программой.
